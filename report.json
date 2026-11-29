@@ -8282,7 +8282,7 @@
       }
     ]
   },
-  "timestamp": "2026-11-28T00:29:36.350Z",
+  "timestamp": "2026-11-29T00:30:09.435Z",
   "repos": [
     {
       "id": "MDEwOlJlcG9zaXRvcnk4MTAyMTg2MA==",
@@ -20774,6 +20774,10 @@
         },
         {
           "name": "s:ttml-imsc",
+          "color": "6bc5c6"
+        },
+        {
+          "name": "s:vc-bitstring-status-list",
           "color": "6bc5c6"
         },
         {
@@ -104486,6 +104490,10 @@
         },
         {
           "name": "s:url",
+          "color": "6bc5c6"
+        },
+        {
+          "name": "s:vc-bitstring-status-list",
           "color": "6bc5c6"
         },
         {
