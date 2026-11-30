@@ -8282,7 +8282,7 @@
       }
     ]
   },
-  "timestamp": "2026-11-29T00:30:09.435Z",
+  "timestamp": "2026-11-30T00:30:16.435Z",
   "repos": [
     {
       "id": "MDEwOlJlcG9zaXRvcnk4MTAyMTg2MA==",
@@ -44852,8 +44852,8 @@
         "login": "w3c"
       },
       "isArchived": false,
-      "homepageUrl": null,
-      "description": null,
+      "homepageUrl": "https://w3c.github.io/dx-qb/",
+      "description": "The RDF Data Cube vocabulary",
       "isPrivate": false,
       "createdAt": "2026-08-17T13:01:17Z",
       "labels": [
@@ -44954,7 +44954,11 @@
         "name": "main"
       },
       "environments": {
-        "nodes": []
+        "nodes": [
+          {
+            "name": "github-pages"
+          }
+        ]
       },
       "branchProtectionRules": {
         "nodes": []
@@ -168246,6 +168250,10 @@
       "createdAt": "2024-12-16T18:49:15Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -168272,6 +168280,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -168317,6 +168341,10 @@
       "createdAt": "2024-04-08T08:46:40Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -168343,6 +168371,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -168394,6 +168438,10 @@
           "color": "ea7472"
         },
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "Agenda+ F2F",
           "color": "000000"
         },
@@ -168432,6 +168480,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "privacy-needs-resolution",
@@ -168515,7 +168579,7 @@
       "labels": [
         {
           "name": "Agenda+",
-          "color": "aaaaaa"
+          "color": "000000"
         },
         {
           "name": "bug",
@@ -168544,6 +168608,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -168615,6 +168695,10 @@
       "createdAt": "2022-12-06T08:15:34Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -168641,6 +168725,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -168690,6 +168790,10 @@
       "createdAt": "2026-05-27T23:29:47Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -168716,6 +168820,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -168787,6 +168907,10 @@
       "createdAt": "2023-04-21T06:53:52Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -168813,6 +168937,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -168864,6 +169004,10 @@
       "createdAt": "2013-05-31T14:28:25Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -168878,6 +169022,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -169003,7 +169163,7 @@
         },
         {
           "name": "Agenda+",
-          "color": "B142EC"
+          "color": "000000"
         },
         {
           "name": "Agenda+ F2F",
@@ -169032,6 +169192,22 @@
         {
           "name": "Issue: too few examples",
           "color": "F9D0C4"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "Priority: High",
@@ -170029,6 +170205,10 @@
       "createdAt": "2017-05-17T16:49:43Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "ee0701"
         },
@@ -170047,6 +170227,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -170162,6 +170358,10 @@
       "createdAt": "2015-07-15T15:10:00Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -170180,6 +170380,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -170244,7 +170460,7 @@
           "color": "008672"
         },
         {
-          "name": "agenda+",
+          "name": "Agenda+",
           "color": "000000"
         },
         {
@@ -170274,6 +170490,22 @@
         {
           "name": "Infrastructure",
           "color": "f9d0c4"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "new principle",
@@ -170368,6 +170600,10 @@
       "createdAt": "2017-01-20T00:06:42Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "ee0701"
         },
@@ -170386,6 +170622,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -170448,8 +170700,8 @@
           "color": "ea7472"
         },
         {
-          "name": "agenda+",
-          "color": "aaaaaa"
+          "name": "Agenda+",
+          "color": "000000"
         },
         {
           "name": "Agenda+ F2F",
@@ -170490,6 +170742,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "privacy-needs-resolution",
@@ -170574,6 +170842,10 @@
       "createdAt": "2013-05-31T14:36:09Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -170588,6 +170860,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -170633,6 +170921,10 @@
       "createdAt": "2014-07-22T19:53:19Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -170651,6 +170943,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -170697,7 +171005,7 @@
       "labels": [
         {
           "name": "Agenda+",
-          "color": "42C35B"
+          "color": "000000"
         },
         {
           "name": "bug",
@@ -170729,19 +171037,19 @@
         },
         {
           "name": "Meeting: Atlantic",
-          "color": "BC67A3"
+          "color": "c2e0c6"
         },
         {
           "name": "Meeting: Eurasia",
-          "color": "abbfa3"
+          "color": "c2e0c6"
         },
         {
           "name": "Meeting: Pacific",
-          "color": "757A73"
+          "color": "c2e0c6"
         },
         {
           "name": "Meeting: Plenary",
-          "color": "24AD9B"
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -170870,6 +171178,10 @@
       "createdAt": "2013-03-15T12:13:08Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -170884,6 +171196,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -170960,7 +171288,7 @@
           "color": "d4c5f9"
         },
         {
-          "name": "agenda+",
+          "name": "Agenda+",
           "color": "000000"
         },
         {
@@ -170970,6 +171298,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "Progress: untriaged",
@@ -171078,6 +171422,10 @@
       "createdAt": "2016-07-30T13:30:22Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "ee0701"
         },
@@ -171096,6 +171444,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -171137,6 +171501,10 @@
       "createdAt": "2016-12-21T17:28:51Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "ee0701"
         },
@@ -171155,6 +171523,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -171211,6 +171595,10 @@
       "createdAt": "2013-05-06T22:05:45Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -171229,6 +171617,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -171278,8 +171682,8 @@
       "createdAt": "2025-05-01T07:23:56Z",
       "labels": [
         {
-          "name": "agenda+",
-          "color": "8c0d63"
+          "name": "Agenda+",
+          "color": "000000"
         },
         {
           "name": "Agenda+ F2F",
@@ -171312,6 +171716,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -171396,8 +171816,8 @@
           "color": "000000"
         },
         {
-          "name": "agenda+",
-          "color": "f5a9b8"
+          "name": "Agenda+",
+          "color": "000000"
         },
         {
           "name": "Agenda+ F2F",
@@ -171450,6 +171870,22 @@
         {
           "name": "i18n-tracker",
           "color": "F9C9FF"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "new thing",
@@ -171556,6 +171992,10 @@
       "createdAt": "2019-06-06T08:20:30Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -171582,6 +172022,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -171638,6 +172094,10 @@
       "createdAt": "2014-10-15T00:32:26Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "duplicate",
           "color": "cccccc"
         },
@@ -171652,6 +172112,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "meta",
@@ -171701,8 +172177,8 @@
       "createdAt": "2019-12-05T22:21:53Z",
       "labels": [
         {
-          "name": "agenda+",
-          "color": "aaaaaa"
+          "name": "Agenda+",
+          "color": "000000"
         },
         {
           "name": "Agenda+ F2F",
@@ -171731,6 +172207,22 @@
         {
           "name": "documentation",
           "color": "750787"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "pink",
@@ -171795,6 +172287,10 @@
       "createdAt": "2013-05-31T14:33:16Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -171809,6 +172305,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -171865,6 +172377,10 @@
       "createdAt": "2013-10-01T18:17:54Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -171879,6 +172395,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -171924,8 +172456,8 @@
       "createdAt": "2021-11-17T14:00:00Z",
       "labels": [
         {
-          "name": "agenda+",
-          "color": "aaaaaa"
+          "name": "Agenda+",
+          "color": "000000"
         },
         {
           "name": "Agenda+ F2F",
@@ -171950,6 +172482,22 @@
         {
           "name": "help wanted",
           "color": "008672"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "new question",
@@ -172078,6 +172626,10 @@
       "createdAt": "2014-10-01T09:45:13Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -172100,6 +172652,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -172156,6 +172724,10 @@
       "createdAt": "2013-07-29T09:11:29Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -172170,6 +172742,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -172219,6 +172807,10 @@
       "createdAt": "2023-12-06T15:07:38Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -172245,6 +172837,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -172318,6 +172926,10 @@
       "createdAt": "2023-01-29T23:04:44Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -172344,6 +172956,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -172393,6 +173021,10 @@
       "createdAt": "2026-09-10T20:54:12Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -172419,6 +173051,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "personal capacity",
@@ -172472,6 +173120,10 @@
       "createdAt": "2020-04-17T13:13:21Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "Agenda+ F2F",
           "color": "000000"
         },
@@ -172518,6 +173170,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "moved?",
@@ -172795,6 +173463,10 @@
       "createdAt": "2015-07-17T09:36:40Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -172813,6 +173485,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -172932,6 +173620,10 @@
       "createdAt": "2015-01-07T17:24:40Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -172950,6 +173642,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -172995,8 +173703,8 @@
       "createdAt": "2024-12-16T18:57:44Z",
       "labels": [
         {
-          "name": "agenda+",
-          "color": "aaaaaa"
+          "name": "Agenda+",
+          "color": "000000"
         },
         {
           "name": "Agenda+ F2F",
@@ -173037,6 +173745,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -173097,6 +173821,10 @@
       "createdAt": "2025-01-10T17:29:40Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -173123,6 +173851,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -173183,6 +173927,10 @@
       "createdAt": "2024-09-19T18:43:32Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "Agenda+ F2F",
           "color": "000000"
         },
@@ -173225,6 +173973,22 @@
         {
           "name": "javascript",
           "color": "168700"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -173270,6 +174034,10 @@
       "createdAt": "2014-12-02T08:39:48Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -173288,6 +174056,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -173344,6 +174128,10 @@
       "createdAt": "2023-04-11T07:14:13Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -173370,6 +174158,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -173428,6 +174232,10 @@
       "createdAt": "2013-05-31T11:21:28Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -173442,6 +174250,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -173498,6 +174322,10 @@
       "createdAt": "2018-09-17T13:37:41Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "d73a4a"
         },
@@ -173520,6 +174348,22 @@
         {
           "name": "invalid",
           "color": "e4e669"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -173574,6 +174418,10 @@
       "createdAt": "2015-01-12T22:00:07Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "bug",
           "color": "fc2929"
         },
@@ -173592,6 +174440,22 @@
         {
           "name": "invalid",
           "color": "e6e6e6"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "question",
@@ -173635,6 +174499,10 @@
       "createdAt": "2024-07-23T12:07:44Z",
       "labels": [
         {
+          "name": "Agenda+",
+          "color": "000000"
+        },
+        {
           "name": "Agenda+ F2F",
           "color": "000000"
         },
@@ -173677,6 +174545,22 @@
         {
           "name": "Issue: security",
           "color": "F9D0C4"
+        },
+        {
+          "name": "Meeting: Atlantic",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Eurasia",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Pacific",
+          "color": "c2e0c6"
+        },
+        {
+          "name": "Meeting: Plenary",
+          "color": "c2e0c6"
         },
         {
           "name": "TAG consensus: ✅ Consensus",
