@@ -8292,7 +8292,7 @@
       }
     ]
   },
-  "timestamp": "2026-12-13T00:29:42.274Z",
+  "timestamp": "2026-12-14T00:30:14.124Z",
   "repos": [
     {
       "id": "MDEwOlJlcG9zaXRvcnk4MTAyMTg2MA==",
@@ -208364,7 +208364,7 @@
       },
       "isArchived": false,
       "homepageUrl": "https://wicg.github.io/soft-navigations/",
-      "description": "Heuristics to detect Single Page Apps soft navigations",
+      "description": "Specification for InteractionContentfulPaint and SoftNavigation performance entries",
       "isPrivate": false,
       "createdAt": "2022-10-06T07:45:33Z",
       "labels": [
