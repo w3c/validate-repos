@@ -183,6 +183,7 @@
   "w3c/Micropub",
   "w3c/motion-sensors",
   "w3c/mst-content-hint",
+  "w3c/native-app-payment-handler",
   "w3c/naur",
   "w3c/navigation-timing",
   "w3c/network-error-logging",

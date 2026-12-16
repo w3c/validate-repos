@@ -127,6 +127,7 @@
   "w3c/merchant-validation",
   "w3c/Micropub",
   "w3c/mst-content-hint",
+  "w3c/native-app-payment-handler",
   "w3c/navigation-timing",
   "w3c/network-error-logging",
   "w3c/openscreenprotocol",
