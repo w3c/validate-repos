@@ -8299,7 +8299,7 @@
       }
     ]
   },
-  "timestamp": "2026-12-19T00:27:53.458Z",
+  "timestamp": "2026-12-20T00:27:16.558Z",
   "repos": [
     {
       "id": "MDEwOlJlcG9zaXRvcnk4MTAyMTg2MA==",
@@ -216079,6 +216079,10 @@
         {
           "name": "component-model",
           "fullName": "WebAssembly/component-model"
+        },
+        {
+          "name": "component-web-bindings",
+          "fullName": "WebAssembly/component-web-bindings"
         },
         {
           "name": "constant-time",
